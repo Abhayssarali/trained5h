@@ -1,0 +1,5 @@
+Model: dqn_2way
+Training Timesteps: 100000
+Trained on: 20260118_014155
+Network: 2-way-single-intersection
+Algorithm: DQN
